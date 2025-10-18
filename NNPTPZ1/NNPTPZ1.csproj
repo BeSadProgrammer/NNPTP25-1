@@ -44,6 +44,12 @@
     <Reference Include="System.Xml" />
   </ItemGroup>
   <ItemGroup>
+    <Compile Include="CliOptions.cs" />
+    <Compile Include="CliParser.cs" />
+    <Compile Include="Rendering\ColorPalette.cs" />
+    <Compile Include="MathTypes\ComplexNumber.cs" />
+    <Compile Include="Rendering\FractalGenerator.cs" />
+    <Compile Include="MathTypes\Polynomial.cs" />
     <Compile Include="Program.cs" />
     <Compile Include="Properties\AssemblyInfo.cs" />
   </ItemGroup>
